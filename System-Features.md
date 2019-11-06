@@ -1,1 +1,1 @@
-![](https://diagrams.visual-paradigm.com/#diagram:proj=0&type=UseCaseDiagram&gallery=/repository/b92c57a8-fe64-40ed-8d29-f990c60442ba.xml&name=ATM)
+/Users/baudunovrapkat/Downloads/ATM.png
